@@ -114,7 +114,7 @@ def calculator(expression: str) -> str:
     """
     Useful for simple math calculations.
     Input should be a valid math expression.
-    Example: 2 + 2, math.sqrt(16), 10 * 5
+    Example: 2 + 3, math.sqrt(16), 10 * 5
     """
 
     try:
